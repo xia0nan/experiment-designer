@@ -201,6 +201,11 @@ cython_debug/
 .cursorignore
 .cursorindexingignore
 
+# Experiment Designer outputs
+db/experiments.db*
+data/experiments/
+docs/experiment_plan.md
+
 # Marimo
 marimo/_static/
 marimo/_lsp/

@@ -1,0 +1,17 @@
+metric_name: string
+population: string
+randomization_unit: string
+
+time_window:
+  start: datetime
+  end: datetime
+
+distribution:
+  mean: float
+  variance: float
+  p50: float
+  p90: float
+
+sample_size: int
+data_source: string
+notes: string

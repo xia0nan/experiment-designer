@@ -1,0 +1,6 @@
+baseline_rate: float
+minimum_detectable_effect: float
+alpha: float
+power: float
+required_sample_size: int
+planned_duration_days: int

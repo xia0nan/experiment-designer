@@ -1,0 +1,72 @@
+experiment_id: string
+title: string
+
+status:
+  enum: [draft, running, stopped, concluded]
+
+decision_type:
+  enum: [ship_or_kill, iterate, learn_only]
+
+owner:
+  team: string
+  contact: string
+
+context:
+  product_area: string
+  feature_surface: string
+  motivation: string
+  constraints:
+    - string
+
+hypothesis:
+  statement: string
+  mechanism: string
+  directional: boolean
+
+metrics:
+  primary:
+    name: string
+    type: enum [binary, continuous, count, ratio, time_to_event]
+    unit: string
+  guardrails:
+    - name: string
+      type: string
+
+population:
+  eligibility: string
+  randomization_unit: enum [user, session, account]
+  allocation:
+    control: float
+    treatment: float
+  exclusions:
+    - string
+
+design:
+  experiment_type: enum [ab, multivariate, holdout]
+  blinding: enum [none, partial]
+  logging_requirements:
+    - string
+
+power_plan:
+  baseline_rate: float
+  minimum_detectable_effect: float
+  alpha: float
+  power: float
+  required_sample_size: int
+  planned_duration_days: int
+
+risks:
+  - category: enum [novelty, interference, ethics, data_quality]
+    description: string
+    severity: enum [low, medium, high]
+
+analysis_plan:
+  statistical_test: string
+  stopping_rule: string
+  segmentation_plan:
+    - string
+
+timestamps:
+  created_at: datetime
+  start_date: datetime
+  planned_end_date: datetime

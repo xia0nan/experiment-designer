@@ -1,0 +1,7 @@
+primary:
+  name: string
+  type: enum [binary, continuous, count, ratio, time_to_event]
+  unit: string
+guardrails:
+  - name: string
+    type: string

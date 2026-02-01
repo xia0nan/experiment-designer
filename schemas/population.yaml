@@ -1,0 +1,7 @@
+eligibility: string
+randomization_unit: enum [user, session, account]
+allocation:
+  control: float
+  treatment: float
+exclusions:
+  - string
